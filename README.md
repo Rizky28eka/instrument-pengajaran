@@ -129,4 +129,4 @@ Released under the [MIT License](LICENSE).
 ## Author
 
 **Rizky Eka Haryadi**  
-[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portfolio](https://heyeka.vercel.app/projects/instrumen-supervisi)
+[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portfolio](https://heyeka.io/projects/instrumen-supervisi)
